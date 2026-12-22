@@ -84,7 +84,7 @@ class AppSettings {
     this.aiProvider = 'None',
     this.geminiApiKey = '',
     this.geminiModel = 'gemini-4-hydrogen',
-    this.geminiImageModel = 'gemini-nano-banana-2.1',
+    this.geminiImageModel = 'gemini-nano-banana-3',
     this.openaiApiKey = '',
     this.openaiModel = 'gpt-4o',
     this.claudeApiKey = '',
@@ -185,7 +185,7 @@ class AppSettings {
         geminiApiKey: _readGeminiKey(json),
         geminiModel: json['geminiModel'] as String? ?? 'gemini-4-hydrogen',
         geminiImageModel:
-            json['geminiImageModel'] as String? ?? 'gemini-nano-banana-2.1',
+            json['geminiImageModel'] as String? ?? 'gemini-nano-banana-3',
         openaiApiKey: _readOpenaiKey(json),
         openaiModel: json['openaiModel'] as String? ?? 'gpt-4o',
         claudeApiKey: _readClaudeKey(json),

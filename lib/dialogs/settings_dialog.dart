@@ -58,6 +58,7 @@ Future<void> showSettingsDialog(BuildContext context, AppState app) async {
   var maxDimension = s.exportMaxDimension;
 
   const geminiImageModels = [
+    'gemini-nano-banana-3',
     'gemini-nano-banana-2.1',
     'gemini-3-pro-image',
     'gemini-3.1-flash-image',
@@ -368,7 +369,7 @@ Future<void> showSettingsDialog(BuildContext context, AppState app) async {
                       controller: geminiImageModelController,
                       decoration: InputDecoration(
                         labelText: L.t('gemini_image_model'),
-                        hintText: 'gemini-nano-banana-2.1',
+                        hintText: 'gemini-nano-banana-3',
                         border: const OutlineInputBorder(),
                         isDense: true,
                       ),
@@ -926,7 +927,7 @@ Future<void> showSettingsDialog(BuildContext context, AppState app) async {
           ? 'gemini-4-hydrogen'
           : geminiModelController.text.trim()
       ..geminiImageModel = geminiImageModelController.text.trim().isEmpty
-          ? 'gemini-nano-banana-2.1'
+          ? 'gemini-nano-banana-3'
           : geminiImageModelController.text.trim()
       ..openaiApiKey = openaiKeyController.text.trim()
       ..openaiModel = openaiModelController.text.trim().isEmpty

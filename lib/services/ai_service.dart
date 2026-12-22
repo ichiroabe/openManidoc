@@ -603,7 +603,7 @@ class AiService {
     ].join(' / ');
     throw AiException('Geminiから画像データを取得できませんでした。'
         '${detail.isEmpty ? '' : '\n$detail'}\n'
-        '画像生成対応モデル(例: gemini-nano-banana-2.1)が'
+        '画像生成対応モデル(例: gemini-nano-banana-3)が'
         '「⚙ 設定」で選ばれているか確認してください。');
   }
 }
